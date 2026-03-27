@@ -1,0 +1,3 @@
+String myWord='';
+
+String man='';

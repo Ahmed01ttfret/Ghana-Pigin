@@ -1,0 +1,550 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:2:1-46:12
+INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:2:1-46:12
+INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:2:1-46:12
+INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:2:1-46:12
+MERGED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:2:1-46:12
+MERGED from [:unity_ads_plugin] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\unity_ads_plugin\intermediates\library_manifest\debug\AndroidManifest.xml:2:1-7:12
+MERGED from [:shared_preferences] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\shared_preferences\intermediates\library_manifest\debug\AndroidManifest.xml:2:1-7:12
+MERGED from [:admob_flutter] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\admob_flutter\intermediates\library_manifest\debug\AndroidManifest.xml:2:1-9:12
+MERGED from [:fluttertoast] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\fluttertoast\intermediates\library_manifest\debug\AndroidManifest.xml:2:1-7:12
+MERGED from [:share] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\share\intermediates\library_manifest\debug\AndroidManifest.xml:2:1-19:12
+MERGED from [com.google.firebase:firebase-ads:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\0acf6141e5bf5bc941d2711998cbd2c9\firebase-ads-19.1.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:firebase-analytics:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\9c41a96d77436a64d52ddf923798f666\firebase-analytics-17.2.2\AndroidManifest.xml:2:1-9:12
+MERGED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:2:1-35:12
+MERGED from [com.google.android.gms:play-services-ads:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\326155273cbf881f2240842c1941df63\jetified-play-services-ads-19.1.0\AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:17:1-55:12
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ce7720e47abf4473a4a01ac1677a174f\play-services-measurement-api-17.2.2\AndroidManifest.xml:17:1-36:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\9819f9c969c8f4b8a50566a730a70115\play-services-measurement-sdk-17.2.2\AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-gass:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\6db70182573d9abe37719c25e3d29481\play-services-gass-19.1.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8f73a5c16aa115382745ad4baee9f0aa\play-services-measurement-impl-17.2.2\AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-ads-identifier:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8cd086d2ce45ce0968ec0761341cabb3\play-services-ads-identifier-17.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:17:1-42:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\84befba4f43950397ada9024f4c3299c\play-services-measurement-sdk-api-17.2.2\AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.gms:play-services-measurement-base:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\336c8bfa0495ff168e276fadf6786302\play-services-measurement-base-17.2.2\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:17:1-47:12
+MERGED from [com.google.android.gms:play-services-stats:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8c6d158c451812cd54bb0b8ac21d6a79\play-services-stats-17.0.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:firebase-common:19.3.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\cd1e11e2c6dcb6a32eab5ba1023ca1bf\jetified-firebase-common-19.3.0\AndroidManifest.xml:15:1-39:12
+MERGED from [com.google.firebase:firebase-iid-interop:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ac903430839d4008d8c82b6d2eba44ae\firebase-iid-interop-17.0.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-base:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ba2b7b0581af06a5884944c5dc9e958b\play-services-base-17.0.0\AndroidManifest.xml:17:1-29:12
+MERGED from [com.google.android.gms:play-services-tasks:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\31d8e9d9c5837675428094e430bc2de6\play-services-tasks-17.0.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:firebase-measurement-connector:18.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\26defcc36dca9479d52ec17da6edcda0\firebase-measurement-connector-18.0.0\AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-basement:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ccf17846789f4e3f9829af0de9b34af5\jetified-play-services-basement-17.0.0\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8f198bf6d72eaabe71f722604b077157\fragment-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.browser:browser:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ee3c798151f2fd2aba8137bb6ea9b3f1\browser-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\a6c3bd821d28528561cfc433ede82180\legacy-support-core-ui-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\cb4622f4332a357b339093a4d47ae55f\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ec7cd4f81a5aafc9d0571d7392d57de0\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\4d6d2c3c429ac76e83983e3d17c6fa21\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7572d05e0b567b81bd3adc07eea97e4d\activity-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\4b65185e3a07f7db53eb67c40cf71876\coordinatorlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8fabbc81ebaf73357fb578cb5dd26057\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\a34b966b26b9b9f2cd09bc57206ba95c\slidingpanelayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\fa30394216fa46755390b5e61b11f45f\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\737342539f124c0fbd75358debbaaf05\swiperefreshlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\93e74d3b0c583c737f6b2ef561c30882\asynclayoutinflater-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.6.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\6cac040aa02f488622036552ad11b281\core-1.6.0\AndroidManifest.xml:17:1-26:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.2.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\d4b7102f31a8c7739c1f9c0de53ad1d0\lifecycle-runtime-2.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.savedstate:savedstate:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b3d6c17fd8b3e492b45579aa6054c6f7\savedstate-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\0eb864812791ea64ad498416a13f4305\lifecycle-livedata-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\59edba4c5b29196b2ffbbb6e35c6a16a\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8281abf13038962f561c57a2a9ea700e\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\fb0a0271c7d19babf76d70a4f31d0da5\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\beeca8e2e39b60e00f3759ed58915026\core-runtime-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\bfe5e7ba42c072eef2d208df12c38924\lifecycle-viewmodel-2.1.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-components:16.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\bf76be2828aa5082b7bfb228c881d296\jetified-firebase-components-16.0.0\AndroidManifest.xml:15:1-23:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\3bff7d716c49e1068be83671525ea44f\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\97fab327ea80d2519d630ec16f356d63\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\98bb5469cb86da2b5f43581d089d2c8f\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\92bdf13998a8359db995ebfeaf0d4b3f\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\df009093caf60cdc93485d7fd6ecd50b\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\c713b3f27c512fed6acb770b366f7b80\jetified-annotation-experimental-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-ads-base:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\2b125cc079bb241bee1cc0ef0d78ea27\play-services-ads-base-19.1.0\AndroidManifest.xml:2:1-9:12
+INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\debug\AndroidManifest.xml:1:1-7:12
+INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\debug\AndroidManifest.xml:1:1-7:12
+INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\debug\AndroidManifest.xml:1:1-7:12
+	package
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:3:5-33
+		INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\debug\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:2:1-46:12
+		INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\debug\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:2:1-46:12
+		INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\debug\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:2:11-69
+application
+ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:4:4-45:19
+MERGED from [:share] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\share\intermediates\library_manifest\debug\AndroidManifest.xml:7:5-17:19
+MERGED from [:share] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\share\intermediates\library_manifest\debug\AndroidManifest.xml:7:5-17:19
+MERGED from [com.google.firebase:firebase-ads:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\0acf6141e5bf5bc941d2711998cbd2c9\firebase-ads-19.1.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-ads:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\0acf6141e5bf5bc941d2711998cbd2c9\firebase-ads-19.1.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-analytics:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\9c41a96d77436a64d52ddf923798f666\firebase-analytics-17.2.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-analytics:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\9c41a96d77436a64d52ddf923798f666\firebase-analytics-17.2.2\AndroidManifest.xml:7:5-20
+MERGED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:12:5-33:19
+MERGED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:12:5-33:19
+MERGED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:28:5-53:19
+MERGED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:28:5-53:19
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ce7720e47abf4473a4a01ac1677a174f\play-services-measurement-api-17.2.2\AndroidManifest.xml:26:5-34:19
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ce7720e47abf4473a4a01ac1677a174f\play-services-measurement-api-17.2.2\AndroidManifest.xml:26:5-34:19
+MERGED from [com.google.android.gms:play-services-measurement-sdk:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\9819f9c969c8f4b8a50566a730a70115\play-services-measurement-sdk-17.2.2\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-measurement-sdk:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\9819f9c969c8f4b8a50566a730a70115\play-services-measurement-sdk-17.2.2\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-gass:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\6db70182573d9abe37719c25e3d29481\play-services-gass-19.1.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-gass:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\6db70182573d9abe37719c25e3d29481\play-services-gass-19.1.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8f73a5c16aa115382745ad4baee9f0aa\play-services-measurement-impl-17.2.2\AndroidManifest.xml:28:5-38:19
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8f73a5c16aa115382745ad4baee9f0aa\play-services-measurement-impl-17.2.2\AndroidManifest.xml:28:5-38:19
+MERGED from [com.google.android.gms:play-services-ads-identifier:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8cd086d2ce45ce0968ec0761341cabb3\play-services-ads-identifier-17.0.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8cd086d2ce45ce0968ec0761341cabb3\play-services-ads-identifier-17.0.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:26:5-40:19
+MERGED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:26:5-40:19
+MERGED from [com.google.android.gms:play-services-measurement-base:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\336c8bfa0495ff168e276fadf6786302\play-services-measurement-base-17.2.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\336c8bfa0495ff168e276fadf6786302\play-services-measurement-base-17.2.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:28:5-45:19
+MERGED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:28:5-45:19
+MERGED from [com.google.android.gms:play-services-stats:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8c6d158c451812cd54bb0b8ac21d6a79\play-services-stats-17.0.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-stats:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8c6d158c451812cd54bb0b8ac21d6a79\play-services-stats-17.0.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-common:19.3.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\cd1e11e2c6dcb6a32eab5ba1023ca1bf\jetified-firebase-common-19.3.0\AndroidManifest.xml:25:5-37:19
+MERGED from [com.google.firebase:firebase-common:19.3.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\cd1e11e2c6dcb6a32eab5ba1023ca1bf\jetified-firebase-common-19.3.0\AndroidManifest.xml:25:5-37:19
+MERGED from [com.google.firebase:firebase-iid-interop:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ac903430839d4008d8c82b6d2eba44ae\firebase-iid-interop-17.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-iid-interop:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ac903430839d4008d8c82b6d2eba44ae\firebase-iid-interop-17.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-base:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ba2b7b0581af06a5884944c5dc9e958b\play-services-base-17.0.0\AndroidManifest.xml:22:5-27:19
+MERGED from [com.google.android.gms:play-services-base:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ba2b7b0581af06a5884944c5dc9e958b\play-services-base-17.0.0\AndroidManifest.xml:22:5-27:19
+MERGED from [com.google.android.gms:play-services-tasks:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\31d8e9d9c5837675428094e430bc2de6\play-services-tasks-17.0.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-tasks:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\31d8e9d9c5837675428094e430bc2de6\play-services-tasks-17.0.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-measurement-connector:18.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\26defcc36dca9479d52ec17da6edcda0\firebase-measurement-connector-18.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.firebase:firebase-measurement-connector:18.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\26defcc36dca9479d52ec17da6edcda0\firebase-measurement-connector-18.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-basement:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ccf17846789f4e3f9829af0de9b34af5\jetified-play-services-basement-17.0.0\AndroidManifest.xml:22:5-26:19
+MERGED from [com.google.android.gms:play-services-basement:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ccf17846789f4e3f9829af0de9b34af5\jetified-play-services-basement-17.0.0\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.core:core:1.6.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\6cac040aa02f488622036552ad11b281\core-1.6.0\AndroidManifest.xml:24:5-89
+MERGED from [androidx.core:core:1.6.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\6cac040aa02f488622036552ad11b281\core-1.6.0\AndroidManifest.xml:24:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\fb0a0271c7d19babf76d70a4f31d0da5\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\fb0a0271c7d19babf76d70a4f31d0da5\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [com.google.android.gms:play-services-ads-base:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\2b125cc079bb241bee1cc0ef0d78ea27\play-services-ads-base-19.1.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-ads-base:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\2b125cc079bb241bee1cc0ef0d78ea27\play-services-ads-base-19.1.0\AndroidManifest.xml:7:5-20
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.6.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\6cac040aa02f488622036552ad11b281\core-1.6.0\AndroidManifest.xml:24:18-86
+	android:label
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:5:9-31
+	android:icon
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:6:9-43
+activity#com.example.pidgin.MainActivity
+ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:7:9-35:20
+	android:launchMode
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:9:13-43
+	android:hardwareAccelerated
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:12:13-47
+	android:windowSoftInputMode
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:13:13-55
+	android:configChanges
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:11:13-163
+	android:theme
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:10:13-47
+	android:name
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:8:13-41
+meta-data#io.flutter.embedding.android.NormalTheme
+ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:18:13-21:17
+	android:resource
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:20:15-52
+	android:name
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:19:15-70
+meta-data#io.flutter.embedding.android.SplashScreenDrawable
+ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:27:13-30:17
+	android:resource
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:29:15-61
+	android:name
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:28:15-79
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:31:13-34:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:32:17-68
+	android:name
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:32:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:33:17-76
+	android:name
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:33:27-74
+meta-data#flutterEmbedding
+ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:38:9-40:33
+	android:value
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:40:13-30
+	android:name
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:39:13-44
+meta-data#com.google.android.gms.ads.APPLICATION_ID
+ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:42:8-44:68
+	android:value
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:44:12-66
+	android:name
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml:43:12-68
+uses-sdk
+INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml
+MERGED from [:unity_ads_plugin] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\unity_ads_plugin\intermediates\library_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:unity_ads_plugin] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\unity_ads_plugin\intermediates\library_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:shared_preferences] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\shared_preferences\intermediates\library_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:shared_preferences] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\shared_preferences\intermediates\library_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:admob_flutter] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\admob_flutter\intermediates\library_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:admob_flutter] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\admob_flutter\intermediates\library_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:fluttertoast] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\fluttertoast\intermediates\library_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:fluttertoast] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\fluttertoast\intermediates\library_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:share] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\share\intermediates\library_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:share] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\share\intermediates\library_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-ads:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\0acf6141e5bf5bc941d2711998cbd2c9\firebase-ads-19.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-ads:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\0acf6141e5bf5bc941d2711998cbd2c9\firebase-ads-19.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-analytics:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\9c41a96d77436a64d52ddf923798f666\firebase-analytics-17.2.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-analytics:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\9c41a96d77436a64d52ddf923798f666\firebase-analytics-17.2.2\AndroidManifest.xml:5:5-44
+MERGED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:5:5-7:41
+MERGED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.gms:play-services-ads:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\326155273cbf881f2240842c1941df63\jetified-play-services-ads-19.1.0\AndroidManifest.xml:21:5-23:52
+MERGED from [com.google.android.gms:play-services-ads:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\326155273cbf881f2240842c1941df63\jetified-play-services-ads-19.1.0\AndroidManifest.xml:21:5-23:52
+MERGED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ce7720e47abf4473a4a01ac1677a174f\play-services-measurement-api-17.2.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ce7720e47abf4473a4a01ac1677a174f\play-services-measurement-api-17.2.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\9819f9c969c8f4b8a50566a730a70115\play-services-measurement-sdk-17.2.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\9819f9c969c8f4b8a50566a730a70115\play-services-measurement-sdk-17.2.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-gass:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\6db70182573d9abe37719c25e3d29481\play-services-gass-19.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-gass:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\6db70182573d9abe37719c25e3d29481\play-services-gass-19.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8f73a5c16aa115382745ad4baee9f0aa\play-services-measurement-impl-17.2.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8f73a5c16aa115382745ad4baee9f0aa\play-services-measurement-impl-17.2.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8cd086d2ce45ce0968ec0761341cabb3\play-services-ads-identifier-17.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8cd086d2ce45ce0968ec0761341cabb3\play-services-ads-identifier-17.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\84befba4f43950397ada9024f4c3299c\play-services-measurement-sdk-api-17.2.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\84befba4f43950397ada9024f4c3299c\play-services-measurement-sdk-api-17.2.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\336c8bfa0495ff168e276fadf6786302\play-services-measurement-base-17.2.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\336c8bfa0495ff168e276fadf6786302\play-services-measurement-base-17.2.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8c6d158c451812cd54bb0b8ac21d6a79\play-services-stats-17.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8c6d158c451812cd54bb0b8ac21d6a79\play-services-stats-17.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:19.3.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\cd1e11e2c6dcb6a32eab5ba1023ca1bf\jetified-firebase-common-19.3.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-common:19.3.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\cd1e11e2c6dcb6a32eab5ba1023ca1bf\jetified-firebase-common-19.3.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-iid-interop:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ac903430839d4008d8c82b6d2eba44ae\firebase-iid-interop-17.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-iid-interop:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ac903430839d4008d8c82b6d2eba44ae\firebase-iid-interop-17.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ba2b7b0581af06a5884944c5dc9e958b\play-services-base-17.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-base:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ba2b7b0581af06a5884944c5dc9e958b\play-services-base-17.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-tasks:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\31d8e9d9c5837675428094e430bc2de6\play-services-tasks-17.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-tasks:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\31d8e9d9c5837675428094e430bc2de6\play-services-tasks-17.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:18.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\26defcc36dca9479d52ec17da6edcda0\firebase-measurement-connector-18.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:18.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\26defcc36dca9479d52ec17da6edcda0\firebase-measurement-connector-18.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-basement:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ccf17846789f4e3f9829af0de9b34af5\jetified-play-services-basement-17.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-basement:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ccf17846789f4e3f9829af0de9b34af5\jetified-play-services-basement-17.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8f198bf6d72eaabe71f722604b077157\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8f198bf6d72eaabe71f722604b077157\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ee3c798151f2fd2aba8137bb6ea9b3f1\browser-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.browser:browser:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ee3c798151f2fd2aba8137bb6ea9b3f1\browser-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\a6c3bd821d28528561cfc433ede82180\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\a6c3bd821d28528561cfc433ede82180\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\cb4622f4332a357b339093a4d47ae55f\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\cb4622f4332a357b339093a4d47ae55f\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ec7cd4f81a5aafc9d0571d7392d57de0\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ec7cd4f81a5aafc9d0571d7392d57de0\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\4d6d2c3c429ac76e83983e3d17c6fa21\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\4d6d2c3c429ac76e83983e3d17c6fa21\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7572d05e0b567b81bd3adc07eea97e4d\activity-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7572d05e0b567b81bd3adc07eea97e4d\activity-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\4b65185e3a07f7db53eb67c40cf71876\coordinatorlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\4b65185e3a07f7db53eb67c40cf71876\coordinatorlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8fabbc81ebaf73357fb578cb5dd26057\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8fabbc81ebaf73357fb578cb5dd26057\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\a34b966b26b9b9f2cd09bc57206ba95c\slidingpanelayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\a34b966b26b9b9f2cd09bc57206ba95c\slidingpanelayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\fa30394216fa46755390b5e61b11f45f\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\fa30394216fa46755390b5e61b11f45f\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\737342539f124c0fbd75358debbaaf05\swiperefreshlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\737342539f124c0fbd75358debbaaf05\swiperefreshlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\93e74d3b0c583c737f6b2ef561c30882\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\93e74d3b0c583c737f6b2ef561c30882\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.6.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\6cac040aa02f488622036552ad11b281\core-1.6.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.6.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\6cac040aa02f488622036552ad11b281\core-1.6.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.2.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\d4b7102f31a8c7739c1f9c0de53ad1d0\lifecycle-runtime-2.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.2.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\d4b7102f31a8c7739c1f9c0de53ad1d0\lifecycle-runtime-2.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b3d6c17fd8b3e492b45579aa6054c6f7\savedstate-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b3d6c17fd8b3e492b45579aa6054c6f7\savedstate-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\0eb864812791ea64ad498416a13f4305\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\0eb864812791ea64ad498416a13f4305\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\59edba4c5b29196b2ffbbb6e35c6a16a\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\59edba4c5b29196b2ffbbb6e35c6a16a\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8281abf13038962f561c57a2a9ea700e\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8281abf13038962f561c57a2a9ea700e\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\fb0a0271c7d19babf76d70a4f31d0da5\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\fb0a0271c7d19babf76d70a4f31d0da5\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\beeca8e2e39b60e00f3759ed58915026\core-runtime-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\beeca8e2e39b60e00f3759ed58915026\core-runtime-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\bfe5e7ba42c072eef2d208df12c38924\lifecycle-viewmodel-2.1.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\bfe5e7ba42c072eef2d208df12c38924\lifecycle-viewmodel-2.1.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-components:16.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\bf76be2828aa5082b7bfb228c881d296\jetified-firebase-components-16.0.0\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-components:16.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\bf76be2828aa5082b7bfb228c881d296\jetified-firebase-components-16.0.0\AndroidManifest.xml:19:5-21:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\3bff7d716c49e1068be83671525ea44f\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\3bff7d716c49e1068be83671525ea44f\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\97fab327ea80d2519d630ec16f356d63\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\97fab327ea80d2519d630ec16f356d63\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\98bb5469cb86da2b5f43581d089d2c8f\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\98bb5469cb86da2b5f43581d089d2c8f\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\92bdf13998a8359db995ebfeaf0d4b3f\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\92bdf13998a8359db995ebfeaf0d4b3f\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\df009093caf60cdc93485d7fd6ecd50b\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\df009093caf60cdc93485d7fd6ecd50b\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\c713b3f27c512fed6acb770b366f7b80\jetified-annotation-experimental-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\c713b3f27c512fed6acb770b366f7b80\jetified-annotation-experimental-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-ads-base:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\2b125cc079bb241bee1cc0ef0d78ea27\play-services-ads-base-19.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-ads-base:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\2b125cc079bb241bee1cc0ef0d78ea27\play-services-ads-base-19.1.0\AndroidManifest.xml:5:5-44
+INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\debug\AndroidManifest.xml
+INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\debug\AndroidManifest.xml
+	tools:overrideLibrary
+		ADDED from [com.google.android.gms:play-services-ads:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\326155273cbf881f2240842c1941df63\jetified-play-services-ads-19.1.0\AndroidManifest.xml:23:9-49
+	android:targetSdkVersion
+		INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\debug\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\debug\AndroidManifest.xml
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\debug\AndroidManifest.xml:6:5-66
+MERGED from [:admob_flutter] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\admob_flutter\intermediates\library_manifest\debug\AndroidManifest.xml:7:5-67
+MERGED from [:admob_flutter] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\admob_flutter\intermediates\library_manifest\debug\AndroidManifest.xml:7:5-67
+MERGED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:10:5-67
+MERGED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:10:5-67
+MERGED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ce7720e47abf4473a4a01ac1677a174f\play-services-measurement-api-17.2.2\AndroidManifest.xml:22:5-67
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ce7720e47abf4473a4a01ac1677a174f\play-services-measurement-api-17.2.2\AndroidManifest.xml:22:5-67
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8f73a5c16aa115382745ad4baee9f0aa\play-services-measurement-impl-17.2.2\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8f73a5c16aa115382745ad4baee9f0aa\play-services-measurement-impl-17.2.2\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\84befba4f43950397ada9024f4c3299c\play-services-measurement-sdk-api-17.2.2\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\84befba4f43950397ada9024f4c3299c\play-services-measurement-sdk-api-17.2.2\AndroidManifest.xml:23:5-67
+MERGED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:23:5-67
+MERGED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:23:5-67
+	android:name
+		ADDED from C:\Users\lenovo\AndroidStudioProjects\pidgin\android\app\src\debug\AndroidManifest.xml:6:22-64
+provider#io.flutter.plugins.share.ShareFileProvider
+ADDED from [:share] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\share\intermediates\library_manifest\debug\AndroidManifest.xml:8:9-16:20
+	android:grantUriPermissions
+		ADDED from [:share] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\share\intermediates\library_manifest\debug\AndroidManifest.xml:12:13-47
+	android:authorities
+		ADDED from [:share] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\share\intermediates\library_manifest\debug\AndroidManifest.xml:10:13-74
+	android:exported
+		ADDED from [:share] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\share\intermediates\library_manifest\debug\AndroidManifest.xml:11:13-37
+	android:name
+		ADDED from [:share] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\share\intermediates\library_manifest\debug\AndroidManifest.xml:9:13-70
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from [:share] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\share\intermediates\library_manifest\debug\AndroidManifest.xml:13:13-15:68
+	android:resource
+		ADDED from [:share] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\share\intermediates\library_manifest\debug\AndroidManifest.xml:15:17-65
+	android:name
+		ADDED from [:share] C:\Users\lenovo\AndroidStudioProjects\pidgin\build\share\intermediates\library_manifest\debug\AndroidManifest.xml:14:17-67
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:9:5-79
+MERGED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ce7720e47abf4473a4a01ac1677a174f\play-services-measurement-api-17.2.2\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ce7720e47abf4473a4a01ac1677a174f\play-services-measurement-api-17.2.2\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8f73a5c16aa115382745ad4baee9f0aa\play-services-measurement-impl-17.2.2\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8f73a5c16aa115382745ad4baee9f0aa\play-services-measurement-impl-17.2.2\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\84befba4f43950397ada9024f4c3299c\play-services-measurement-sdk-api-17.2.2\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\84befba4f43950397ada9024f4c3299c\play-services-measurement-sdk-api-17.2.2\AndroidManifest.xml:24:5-79
+MERGED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:22:5-79
+MERGED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:9:22-76
+activity#com.unity3d.services.ads.adunit.AdUnitActivity
+ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:13:9-17:74
+	android:hardwareAccelerated
+		ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:16:13-47
+	android:configChanges
+		ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:15:13-170
+	android:theme
+		ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:17:13-71
+	android:name
+		ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:14:13-74
+activity#com.unity3d.services.ads.adunit.AdUnitTransparentActivity
+ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:18:9-22:86
+	android:hardwareAccelerated
+		ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:21:13-47
+	android:configChanges
+		ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:20:13-170
+	android:theme
+		ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:22:13-83
+	android:name
+		ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:19:13-85
+activity#com.unity3d.services.ads.adunit.AdUnitTransparentSoftwareActivity
+ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:23:9-27:86
+	android:hardwareAccelerated
+		ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:26:13-48
+	android:configChanges
+		ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:25:13-170
+	android:theme
+		ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:27:13-83
+	android:name
+		ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:24:13-93
+activity#com.unity3d.services.ads.adunit.AdUnitSoftwareActivity
+ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:28:9-32:74
+	android:hardwareAccelerated
+		ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:31:13-48
+	android:configChanges
+		ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:30:13-170
+	android:theme
+		ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:32:13-71
+	android:name
+		ADDED from [com.unity3d.ads:unity-ads:3.7.5] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\935f0c7010323ba458706dd02732b01f\unity-ads-3.7.5\AndroidManifest.xml:29:13-82
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ce7720e47abf4473a4a01ac1677a174f\play-services-measurement-api-17.2.2\AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ce7720e47abf4473a4a01ac1677a174f\play-services-measurement-api-17.2.2\AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8f73a5c16aa115382745ad4baee9f0aa\play-services-measurement-impl-17.2.2\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8f73a5c16aa115382745ad4baee9f0aa\play-services-measurement-impl-17.2.2\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\84befba4f43950397ada9024f4c3299c\play-services-measurement-sdk-api-17.2.2\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\84befba4f43950397ada9024f4c3299c\play-services-measurement-sdk-api-17.2.2\AndroidManifest.xml:25:5-68
+MERGED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:24:5-68
+MERGED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:24:5-68
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:25:22-65
+uses-permission#com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:26:5-110
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8f73a5c16aa115382745ad4baee9f0aa\play-services-measurement-impl-17.2.2\AndroidManifest.xml:26:5-110
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8f73a5c16aa115382745ad4baee9f0aa\play-services-measurement-impl-17.2.2\AndroidManifest.xml:26:5-110
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:26:22-107
+receiver#com.google.android.gms.measurement.AppMeasurementReceiver
+ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:29:9-33:20
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:31:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:30:13-85
+receiver#com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver
+ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:34:9-42:20
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8f73a5c16aa115382745ad4baee9f0aa\play-services-measurement-impl-17.2.2\AndroidManifest.xml:29:9-37:20
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\8f73a5c16aa115382745ad4baee9f0aa\play-services-measurement-impl-17.2.2\AndroidManifest.xml:29:9-37:20
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:36:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:37:13-36
+	android:permission
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:38:13-69
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:35:13-100
+intent-filter#action:name:com.android.vending.INSTALL_REFERRER
+ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:39:13-41:29
+action#com.android.vending.INSTALL_REFERRER
+ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:40:17-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:40:25-76
+service#com.google.android.gms.measurement.AppMeasurementService
+ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:44:9-47:40
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:46:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:47:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:45:13-84
+service#com.google.android.gms.measurement.AppMeasurementJobService
+ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:48:9-52:72
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:50:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:51:13-37
+	android:permission
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:52:13-69
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b30da28c67f79e2e292a453410db8762\play-services-measurement-17.2.2\AndroidManifest.xml:49:13-87
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.android.gms:play-services-measurement-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ce7720e47abf4473a4a01ac1677a174f\play-services-measurement-api-17.2.2\AndroidManifest.xml:27:9-33:19
+MERGED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:29:9-35:19
+MERGED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:29:9-35:19
+MERGED from [com.google.firebase:firebase-common:19.3.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\cd1e11e2c6dcb6a32eab5ba1023ca1bf\jetified-firebase-common-19.3.0\AndroidManifest.xml:32:9-36:35
+MERGED from [com.google.firebase:firebase-common:19.3.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\cd1e11e2c6dcb6a32eab5ba1023ca1bf\jetified-firebase-common-19.3.0\AndroidManifest.xml:32:9-36:35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ce7720e47abf4473a4a01ac1677a174f\play-services-measurement-api-17.2.2\AndroidManifest.xml:29:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:19.3.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\cd1e11e2c6dcb6a32eab5ba1023ca1bf\jetified-firebase-common-19.3.0\AndroidManifest.xml:36:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:19.3.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\cd1e11e2c6dcb6a32eab5ba1023ca1bf\jetified-firebase-common-19.3.0\AndroidManifest.xml:34:13-43
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ce7720e47abf4473a4a01ac1677a174f\play-services-measurement-api-17.2.2\AndroidManifest.xml:28:13-84
+meta-data#com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar
+ADDED from [com.google.android.gms:play-services-measurement-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ce7720e47abf4473a4a01ac1677a174f\play-services-measurement-api-17.2.2\AndroidManifest.xml:30:13-32:85
+	android:value
+		ADDED from [com.google.android.gms:play-services-measurement-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ce7720e47abf4473a4a01ac1677a174f\play-services-measurement-api-17.2.2\AndroidManifest.xml:32:17-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:17.2.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ce7720e47abf4473a4a01ac1677a174f\play-services-measurement-api-17.2.2\AndroidManifest.xml:31:17-139
+activity#com.google.android.gms.ads.AdActivity
+ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:29:9-33:64
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:32:13-37
+	android:configChanges
+		ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:31:13-122
+	android:theme
+		ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:33:13-61
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:30:13-65
+provider#com.google.android.gms.ads.MobileAdsInitProvider
+ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:35:9-39:39
+	android:authorities
+		ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:37:13-73
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:38:13-37
+	android:initOrder
+		ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:39:13-36
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\7a2df93641c66b90fb0c630454a25045\play-services-ads-lite-19.1.0\AndroidManifest.xml:36:13-76
+uses-permission#com.google.android.c2dm.permission.RECEIVE
+ADDED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:26:5-82
+	android:name
+		ADDED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:26:22-79
+meta-data#com.google.firebase.components:com.google.firebase.iid.Registrar
+ADDED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:32:13-34:85
+	android:value
+		ADDED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:34:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:33:17-96
+receiver#com.google.firebase.iid.FirebaseInstanceIdReceiver
+ADDED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:37:9-44:20
+	android:exported
+		ADDED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:39:13-36
+	android:permission
+		ADDED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:40:13-73
+	android:name
+		ADDED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:38:13-78
+intent-filter#action:name:com.google.android.c2dm.intent.RECEIVE
+ADDED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:41:13-43:29
+action#com.google.android.c2dm.intent.RECEIVE
+ADDED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:42:17-81
+	android:name
+		ADDED from [com.google.firebase:firebase-iid:20.0.2] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\b622719373e1fb21b559ce38094ab646\firebase-iid-20.0.2\AndroidManifest.xml:42:25-78
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:19.3.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\cd1e11e2c6dcb6a32eab5ba1023ca1bf\jetified-firebase-common-19.3.0\AndroidManifest.xml:26:9-30:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:19.3.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\cd1e11e2c6dcb6a32eab5ba1023ca1bf\jetified-firebase-common-19.3.0\AndroidManifest.xml:28:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:19.3.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\cd1e11e2c6dcb6a32eab5ba1023ca1bf\jetified-firebase-common-19.3.0\AndroidManifest.xml:29:13-37
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:19.3.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\cd1e11e2c6dcb6a32eab5ba1023ca1bf\jetified-firebase-common-19.3.0\AndroidManifest.xml:30:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:19.3.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\cd1e11e2c6dcb6a32eab5ba1023ca1bf\jetified-firebase-common-19.3.0\AndroidManifest.xml:27:13-77
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ba2b7b0581af06a5884944c5dc9e958b\play-services-base-17.0.0\AndroidManifest.xml:23:9-26:75
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ba2b7b0581af06a5884944c5dc9e958b\play-services-base-17.0.0\AndroidManifest.xml:25:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ba2b7b0581af06a5884944c5dc9e958b\play-services-base-17.0.0\AndroidManifest.xml:26:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ba2b7b0581af06a5884944c5dc9e958b\play-services-base-17.0.0\AndroidManifest.xml:24:13-79
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ccf17846789f4e3f9829af0de9b34af5\jetified-play-services-basement-17.0.0\AndroidManifest.xml:23:9-25:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ccf17846789f4e3f9829af0de9b34af5\jetified-play-services-basement-17.0.0\AndroidManifest.xml:25:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:17.0.0] C:\Users\lenovo\.gradle\caches\transforms-2\files-2.1\ccf17846789f4e3f9829af0de9b34af5\jetified-play-services-basement-17.0.0\AndroidManifest.xml:24:13-58
